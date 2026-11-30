@@ -9,6 +9,10 @@ libmediainfo (25.04+dfsg-1deepin2) unstable; urgency=medium
     Upstream:
     https://github.com/MediaArea/MediaInfoLib/commit/d1d8295d58c5dc777a0
     9b87a6bb6ba38bda737a0
+  * fix(cve): CVE-2026-138380 (medium) - Ogg: Fix Element_Offset
+    exceeding Element_Size   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/fdb989ae7dec05818b2
+    efa189611fdd5d324cc57
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 08:26:34 +0800
 
