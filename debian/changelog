@@ -1,3 +1,12 @@
+libmediainfo (25.04+dfsg-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-135441 (medium) - fix(Mpeg4/Descriptors):
+    default-initialize conformance pointer members   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/eb999843362ca8a2dcb
+    a6a554fb5415a61287b97
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 08:26:34 +0800
+
 libmediainfo (25.04+dfsg-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
