@@ -9,6 +9,11 @@ libmediainfo (25.04+dfsg-1deepin1) unstable; urgency=medium
     before using   Upstream:
     https://github.com/MediaArea/MediaInfoLib/commit/94fdf1983d3bae7bab9
     6986c96392dcbebd6ac29
+  * fix(cve): CVE-2026-135444 (medium) - fix(Video): bounds-check
+    bitstream indices in Vc1/Mpegv/Mpeg4v Streams_Fill   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/bf08c9644fc4681bebd
+    bac12ed3fc9a84998da54,https://github.com/MediaArea/MediaInfoLib/comm
+    it/b8ca003457595f9541788682fa094cc4738665c6
 
  -- tunaichao <tunaichao@uniontech.com>  Mon, 21 Sep 2026 15:25:41 +0800
 
