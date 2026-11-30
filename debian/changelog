@@ -5,6 +5,10 @@ libmediainfo (25.04+dfsg-1deepin1) unstable; urgency=medium
     tfsxml_leave generic '<!' handling   Upstream:
     https://github.com/MediaArea/MediaInfoLib/commit/7fc7fb3d17ae23f5c08
     f89cf2422d593c4c4212a
+  * fix(cve): CVE-2026-132754 (unknown) - MPEG4: Validate sizes in iloc
+    before using   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/94fdf1983d3bae7bab9
+    6986c96392dcbebd6ac29
 
  -- tunaichao <tunaichao@uniontech.com>  Mon, 21 Sep 2026 15:25:41 +0800
 

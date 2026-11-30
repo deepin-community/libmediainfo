@@ -1,2 +1,3 @@
 Don-t-disable-visibility-on-ppc64-arch.patch
 CVE-2026-132755.patch
+CVE-2026-132754.patch
