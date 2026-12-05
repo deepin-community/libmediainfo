@@ -19,6 +19,10 @@ libmediainfo (25.04+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/MediaArea/MediaInfoLib/commit/6bacf12f0a7e5d72d7e
     46e4efb721f64b50348ba,https://github.com/MediaArea/MediaInfoLib/comm
     it/2a13d1b98525bcf789472b4fd80562f8e1b0756b
+  * fix(cve): CVE-2026-22554 (high) - Channel splitting: fix crashes
+    with buggy content   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/be2b540d7d9ee844dda
+    4746a76eecadafc1b440d
 
  -- tunaichao <tunaichao@uniontech.com>  Mon, 21 Sep 2026 15:25:41 +0800
 
