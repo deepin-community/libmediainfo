@@ -23,6 +23,10 @@ libmediainfo (25.04+dfsg-1deepin1) unstable; urgency=medium
     with buggy content   Upstream:
     https://github.com/MediaArea/MediaInfoLib/commit/be2b540d7d9ee844dda
     4746a76eecadafc1b440d
+  * fix(cve): CVE-2026-28764 (high) - x LXF: fix crashes with buggy
+    files   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/622af6adbe1fd8587d6
+    ded010cddf47f6f4e9e44
 
  -- tunaichao <tunaichao@uniontech.com>  Mon, 21 Sep 2026 15:25:41 +0800
 
