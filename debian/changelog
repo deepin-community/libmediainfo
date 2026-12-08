@@ -1,6 +1,54 @@
+libmediainfo (25.04+dfsg-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-135441 (medium) - fix(Mpeg4/Descriptors):
+    default-initialize conformance pointer members   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/eb999843362ca8a2dcb
+    a6a554fb5415a61287b97
+  * fix(cve): CVE-2026-135445 (medium) - fix(TimeCode): reject 'h'-unit
+    timestamps whose sub-second precision underflows FramesRate
+    Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/d1d8295d58c5dc777a0
+    9b87a6bb6ba38bda737a0
+  * fix(cve): CVE-2026-138380 (medium) - Ogg: Fix Element_Offset
+    exceeding Element_Size   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/fdb989ae7dec05818b2
+    efa189611fdd5d324cc57
+  * fix(cve): CVE-2026-135443 (medium) - fix(Video): bounds-check
+    bitstream indices in Vc1/Mpegv/Mpeg4v Streams_Fill   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/bf08c9644fc4681bebd
+    bac12ed3fc9a84998da54
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 08:26:34 +0800
+
 libmediainfo (25.04+dfsg-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
+  * fix(cve): CVE-2026-132755 (unknown) - tfsxml: fix off-by-one in
+    tfsxml_leave generic '<!' handling   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/7fc7fb3d17ae23f5c08
+    f89cf2422d593c4c4212a
+  * fix(cve): CVE-2026-132754 (unknown) - MPEG4: Validate sizes in iloc
+    before using   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/94fdf1983d3bae7bab9
+    6986c96392dcbebd6ac29
+  * fix(cve): CVE-2026-135444 (medium) - fix(Video): bounds-check
+    bitstream indices in Vc1/Mpegv/Mpeg4v Streams_Fill   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/bf08c9644fc4681bebd
+    bac12ed3fc9a84998da54,https://github.com/MediaArea/MediaInfoLib/comm
+    it/b8ca003457595f9541788682fa094cc4738665c6
+  * fix(cve): CVE-2026-135440 (unknown) - Vorbis: Call BS_End_LE before
+    early returns   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/6bacf12f0a7e5d72d7e
+    46e4efb721f64b50348ba,https://github.com/MediaArea/MediaInfoLib/comm
+    it/2a13d1b98525bcf789472b4fd80562f8e1b0756b
+  * fix(cve): CVE-2026-22554 (high) - Channel splitting: fix crashes
+    with buggy content   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/be2b540d7d9ee844dda
+    4746a76eecadafc1b440d
+  * fix(cve): CVE-2026-28764 (high) - x LXF: fix crashes with buggy
+    files   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/622af6adbe1fd8587d6
+    ded010cddf47f6f4e9e44
 
  -- tunaichao <tunaichao@uniontech.com>  Mon, 21 Sep 2026 15:25:41 +0800
 
