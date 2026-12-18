@@ -1,3 +1,13 @@
+libmediainfo (25.04+dfsg-1deepin3) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-138208 (medium) - MPEG-4: crashes with malformed
+    track boxes   Upstream:
+    https://github.com/MediaArea/MediaInfoLib/commit/868ced6db9a09fe4142
+    e48b2d2eec6354091015f.patch
+  * Fix DEP-3 Last-Update date format in CVE-2026-135445.patch.
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 10:15:00 +0800
+
 libmediainfo (25.04+dfsg-1deepin2) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135441 (medium) - fix(Mpeg4/Descriptors):
